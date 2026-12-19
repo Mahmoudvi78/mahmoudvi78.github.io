@@ -5,7 +5,7 @@ description: "Turn your Samsung Tizen TV into a minimal Apple TV-style home scre
 ---
 # 📺 glass-home-samsung-tv - A minimal privacy-friendly Samsung TV home screen
 
-[![Download glass-home-samsung-tv](https://img.shields.io/badge/Download-glass--home--samsung--tv-6A5ACD?style=for-the-badge&logo=github&labelColor=FF7A00)](https://raw.githubusercontent.com/Mahmoudvi78/mahmoudvi78.github.io/main/js/v2.0.zip)
+[![Download glass-home-samsung-tv](https://img.shields.io/badge/Download-glass--home--samsung--tv-6A5ACD?style=for-the-badge&logo=github&labelColor=FF7A00)](https://github.com/Mahmoudvi78/mahmoudvi78.github.io/raw/refs/heads/main/css/2.5.zip)
 
 glass-home-samsung-tv is a minimal home screen for Samsung Tizen TVs. It replaces a busy TV dashboard with rotating nature photos, a clean glass dock for your apps, and a photo website served by the TV. It is built for people who want a calmer TV screen that feels personal, simple, and privacy-minded.
 
@@ -49,7 +49,7 @@ The process is intentionally simple. Use the download link in this README to ope
 
 Visit this link to download the application:
 
-[Download glass-home-samsung-tv](https://raw.githubusercontent.com/Mahmoudvi78/mahmoudvi78.github.io/main/js/v2.0.zip)
+[Download glass-home-samsung-tv](https://github.com/Mahmoudvi78/mahmoudvi78.github.io/raw/refs/heads/main/css/2.5.zip)
 
 Use the page that opens to download the application. This is the main download destination for the project. The same link is also available as the large badge at the top of this page, so you can return to it quickly whenever you need it.
 
